@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For p equal to 2 the block at index 1 has square sum 2, and for p equal to 5 the block at index 1 has square sum 40, both divisible.",
+      "clause": "source-claim",
+      "conclusion": "hasBlock p, that is some block of p consecutive Fibonacci numbers starting at a positive index has square sum divisible by p.",
+      "definitions": "fibBlock i k is the sum of the squares of the k Fibonacci numbers starting at index i, and hasBlock k says k is positive and divides such a sum for some starting index at least one, which is the qualifying block of the entry. Nat.Prime is the standard primality predicate of Mathlib, matching A000040.",
+      "dependencies": "Nat.fib, Nat.Prime and finite sums from Mathlib. A proof uses the law of quadratic reciprocity for five and the rank of apparition, not included in the target.",
+      "hypotheses": "Only primality of p. No restriction to primes other than five is made, as in the entry, so the base five is also covered.",
+      "nonvacuity": "Primes exist in every range and each gives a genuine existential claim, which I confirmed for every prime below twenty thousand.",
+      "quantifiers": "Universal over primes p with an existential starting index inside hasBlock, matching contains all prime numbers, where each prime may use its own block.",
+      "scope_and_credit": "The target covers the prime inclusion only. The source and credit name Ctibor O. Zizka as author of revision 15, which matches the author line of the entry; the edition gives no proof, so no prior solution role is needed.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "43bf23595e03269606a4a11ad4b7864b36de4c794ef9d1a5f1182273c03e765f",
+  "repository": "lean4human/L4H-20261215-005759-8CFB-PrimeFibonacciSquareBlockLengths",
+  "reviewer_operation": "site-review-yuNK5Fbzp40h-3wOpBBM62AXfNPrdWMWgcycds7Xl1g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line 8 begins with one clause: every prime is a member. The Lean target states hasBlock for every prime, with no other hypothesis.",
+  "source_digest": "c01c758e0da4ab9210753ffbd316d7a42c4b25a1403a395b04f1550b0965a107",
+  "target_id": "proposition"
+}
