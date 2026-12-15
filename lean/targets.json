@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "61138b8de5fcea4f3a20e67fbb60adc77b9ce3a430da191821ab8f805277341a",
-      "source": {
-        "revision": "eda50a0c134653795e1923f03349b2edb85c07e5",
-        "path": "README.md",
-        "sha256": "c01c758e0da4ab9210753ffbd316d7a42c4b25a1403a395b04f1550b0965a107",
-        "authors": [
-          "Ctibor O. Zizka"
-        ],
-        "locator": "Prime lengths, line 8",
-        "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author."
-      },
       "reading": {
         "en": {
           "statement": "For every prime $p$ there is an $i\\ge1$ such that $p\\mid\\sum_{j=0}^{p-1} F_{i+j}^2$.",
@@ -35,7 +23,43 @@
           "title": "素数长度的斐波那契平方和整除性",
           "value": "这条断言覆盖无穷多个长度，包括五以外的素数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At the smallest prime the first two positive Fibonacci numbers have square sum two.",
+        "correspondence": {
+          "conclusion": "For every prime $p$ there is an $i\\ge1$ such that $p\\mid\\sum_{j=0}^{p-1} F_{i+j}^2$.",
+          "correspondence": "The starting index is allowed to depend on the prime.",
+          "definitions": "Let $F_0=0$, $F_1=1$ and $F_{j+2}=F_{j+1}+F_j$. A qualifying block has positive length $k$, starts at $i\\ge1$ and satisfies $k\\mid\\sum_{j=0}^{k-1}F_{i+j}^2$.",
+          "hypotheses": "Let $F_0=0$, $F_1=1$ and $F_{j+2}=F_{j+1}+F_j$. A qualifying block has positive length $k$, starts at $i\\ge1$ and satisfies $k\\mid\\sum_{j=0}^{k-1}F_{i+j}^2$.",
+          "reviewer": "site-review-yuNK5Fbzp40h-3wOpBBM62AXfNPrdWMWgcycds7Xl1g",
+          "scope": "Prime lengths, line 8",
+          "source_statement": "Contains all prime numbers (A000040)"
+        },
+        "dependencies": "The Fibonacci recurrence, sums over finite ranges, natural divisibility and modular residues.",
+        "domains": "Natural Fibonacci indices and positive block lengths. Finite sums use offsets starting at zero.",
+        "evidence": {
+          "audit_sha256": "c92bd3c7e09d1951b810c7b584390aa7a7b0c25932b1ff9c9a511f9c08fe7029",
+          "owner_pull_request": 1,
+          "proposal_sha256": "43bf23595e03269606a4a11ad4b7864b36de4c794ef9d1a5f1182273c03e765f"
+        },
+        "nonvacuity": "The block starting at the first index with length two has two unit terms. Length four supplies a test of exclusion.",
+        "preparer": "site-publication-eda50a0c134653795e1923f03349b2edb85c07e5",
+        "reviewer": "site-review-yuNK5Fbzp40h-3wOpBBM62AXfNPrdWMWgcycds7Xl1g",
+        "source_sha256": "c01c758e0da4ab9210753ffbd316d7a42c4b25a1403a395b04f1550b0965a107",
+        "target_digest": "61138b8de5fcea4f3a20e67fbb60adc77b9ce3a430da191821ab8f805277341a"
+      },
+      "source": {
+        "authors": [
+          "Ctibor O. Zizka"
+        ],
+        "locator": "Prime lengths, line 8",
+        "path": "README.md",
+        "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author.",
+        "revision": "eda50a0c134653795e1923f03349b2edb85c07e5",
+        "sha256": "c01c758e0da4ab9210753ffbd316d7a42c4b25a1403a395b04f1550b0965a107"
+      },
+      "state": "ready",
+      "target_digest": "61138b8de5fcea4f3a20e67fbb60adc77b9ce3a430da191821ab8f805277341a"
     }
   }
 }
